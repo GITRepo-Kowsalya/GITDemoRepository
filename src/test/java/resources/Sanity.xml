@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Parallel Method Suite"  thread-count="3">
+
+   <listeners>
+		<listener
+			class-name="automation.SeleniumProject.commonTests.ReportListener" />
+  </listeners>
+
+	<test name="Product Catalog Tests">
+		<classes>
+			<class name="automation.SeleniumProject.Tests.ProductCatalogTest">
+			<!--<class name="automation.SeleniumProject.Tests.ErrorValidationTest"/>-->
+			<methods>
+				<include name="AddSingleProductToCart" />
+			</methods>
+		</class>
+		</classes>
+	</test>
+
+</suite>

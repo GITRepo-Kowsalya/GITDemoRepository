@@ -1,0 +1,14 @@
+[
+	{
+		"emailId": "testuser@testmail.com",
+		"password": "Password@01",
+		"productToBuy": "ZARA COAT 3"
+	},
+	
+	{
+		"emailId": "dummyuserTest@test.com",
+		"password": "Password@02",
+		"productToBuy": "ADIDAS ORIGINAL"
+		
+	}
+]

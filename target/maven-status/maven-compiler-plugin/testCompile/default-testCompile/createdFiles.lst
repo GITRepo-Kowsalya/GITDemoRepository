@@ -1,0 +1,5 @@
+automation\SeleniumProject\Tests\ErrorValidationTest.class
+automation\SeleniumProject\commonTests\ReportListener.class
+automation\SeleniumProject\Tests\ProductCatalogTest.class
+automation\SeleniumProject\commonTests\BaseTest.class
+ProblemSolving\SolveProblem.class
