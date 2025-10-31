@@ -15,10 +15,14 @@ public class DummyTest extends BaseTest {
         System.out.println("This is another method in DummyTest class");
     }
 
-	public void AnotherMethodTwo() {
+	public void thirdMethod() {
 		System.out.println("This is yet another method in DummyTest class");
-		
 	}
+
+	public void fourthMethod() {
+		System.out.println("This is the fourth method in DummyTest class");
+	}
+	
 	
 	
 
