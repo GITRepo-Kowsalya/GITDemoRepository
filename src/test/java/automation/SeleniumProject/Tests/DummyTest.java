@@ -11,6 +11,15 @@ public class DummyTest extends BaseTest {
 		System.out.println("This is a dummy test simple print message");
 	}
 	
+	public void anotherMethod() {
+        System.out.println("This is another method in DummyTest class");
+    }
+
+	public void AnotherMethodTwo() {
+		System.out.println("This is yet another method in DummyTest class");
+		
+	}
+	
 	
 
 }
