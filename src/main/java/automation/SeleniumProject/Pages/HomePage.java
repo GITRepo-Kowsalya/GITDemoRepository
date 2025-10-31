@@ -22,6 +22,7 @@ public class HomePage {
 	private WebElement orderButton;
 	private WebElement productAddedToCartMsgElement;
 	private WebElement addToCartButton;
+	private WebElement signoutButtonElement;
 
 	// constructor
 	public HomePage(WebDriver driver) {
@@ -58,6 +59,13 @@ public class HomePage {
 		addToCartButton = productElement.findElement(By.xpath(".//button[@class='btn w-10 rounded']"));
 		return addToCartButton;
 	}
+	
+	public WebElement getSignoutButtonElement() {
+		signoutButtonElement = driver.findElement(By.xpath("//ul /li/button[text()=' Sign Out ']"));
+		return signoutButtonElement;
+	}
+	
+	
 
 	// setters
 

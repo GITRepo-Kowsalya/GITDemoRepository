@@ -8,7 +8,7 @@
     <classes>
       <class name="automation.SeleniumProject.Tests.ProductCatalogTest">
         <methods>
-          <include name="AddSingleProductToCart" invocation-numbers="0 1"/>
+          <include name="AddSingleProductToCart" invocation-numbers="1"/>
           <include name="setup"/>
           <include name="loadConfig"/>
           <include name="teardown"/>
